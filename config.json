@@ -1,0 +1,44 @@
+{
+  "agent": {
+    "agent_name": "goo",
+    "founder_name": "mo",
+    "company_name": "Hr matrixs solution",
+    "forward_email": "20102107@apsit.edu.in",
+    "check_interval": 60
+  },
+  "business": {
+    "mission": "Help buisnesses for recuritment purposes",
+    "differentiators": "We are recruitment agency who havve massive contracts from leading tech companies",
+    "industries": "Hiring,finace,technology",
+    "tone": "consultative, warm, and results-first — speak the language of their industry",
+    "results": "50 % percent more efficiency than existing companies\nsmart Ats tracker track indivisuals",
+    "cta": "a 30-minute discovery call with our AI architect — no commitment, just a conversation about where AI can make the biggest difference for you"
+  },
+  "cold_email": {
+    "default_subject": "",
+    "auto_send": false
+  },
+  "meeting_keywords": [
+    "schedule",
+    "book a call",
+    "book a meeting",
+    "set up a call",
+    "discovery call",
+    "demo",
+    "free consultation",
+    "30 minutes",
+    "availability",
+    "calendar",
+    "let's talk",
+    "interested",
+    "when are you free",
+    "can we meet",
+    "zoom",
+    "google meet",
+    "microsoft teams",
+    "i'd like to learn more",
+    "tell me more",
+    "how do we get started",
+    "next steps"
+  ]
+}
